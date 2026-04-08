@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+.pnp
+.pnp.js
+
+# Env variables
+.env
+backend/.env
+
+# Uploads directory (avoid pushing gigabytes of 3D models)
+backend/uploads/
+
+# Build folders
+build/
+dist/
+out/
+frontend/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
